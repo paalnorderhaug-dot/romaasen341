@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rømåsen 341 | Informasjon til leietakere</title>
+
+<style>
+:root{
+    --primary:#2c5f4f;
+    --secondary:#f4f7f5;
+    --accent:#d8e8df;
+    --text:#333;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height:1.6;
+    color:var(--text);
+    background:#fff;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+    url("https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+nav{
+    background:var(--primary);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav ul{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    list-style:none;
+}
+
+nav a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:rgba(255,255,255,0.15);
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+section{
+    padding:60px 0;
+    border-bottom:1px solid #e5e5e5;
+}
+
+section:nth-child(even){
+    background:var(--secondary);
+}
+
+h2{
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+    margin-top:15px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+.checklist li{
+    margin-bottom:10px;
+}
+
+footer{
+    background:var(--primary);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.highlight{
+    background:var(--accent);
+    padding:20px;
+    border-radius:10px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2rem;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Rømåsen 341</h1>
+    <p>Praktisk informasjon for et hyggelig opphold på Sjusjøen</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#velkommen">Velkommen</a></li>
+<li><a href="#adkomst">Adkomst</a></li>
+<li><a href="#fyring">Fyring</a></li>
+<li><a href="#badstu">Badstu</a></li>
+<li><a href="#renovasjon">Renovasjon</a></li>
+<li><a href="#vann">Vann</a></li>
+<li><a href="#elbil">Elbil</a></li>
+<li><a href="#utsjekk">Utsjekk</a></li>
+<li><a href="#kontakt">Kontakt</a></li>
+</ul>
+</nav>
+
+<section id="velkommen">
+<div class="container">
+<h2>Velkommen til Rømåsen 341</h2>
+
+<div class="card">
+<p>
+Velkommen til hytta på Sjusjøen! Her finner du all praktisk informasjon du trenger for et hyggelig opphold.
+</p>
+
+<h3>Husregler</h3>
+<ul>
+<li>Vis hensyn til naboene.</li>
+<li>Røyking innendørs er ikke tillatt.</li>
+<li>Rapporter eventuelle skader så snart som mulig.</li>
+<li>Etterlat hytta slik du selv ønsker å finne den.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="adkomst">
+<div class="container">
+<h2>Adkomst og parkering</h2>
+
+<div class="info-grid">
+
+<div class="card">
+<h3>Adresse</h3>
+<p>
+Rømåsen 341<br>
+2612 Sjusjøen
+</p>
+</div>
+
+<div class="card">
+<h3>Parkering</h3>
+<p>
+Parker på oppmerkede områder ved hytta. Hold adkomstveien fri for brøytebil.
+</p>
+</div>
+
+<div class="card">
+<h3>Vinterkjøring</h3>
+<p>
+Veiene er normalt brøytet. I perioder med mye snø anbefales gode vinterdekk eller firehjulstrekk.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="fyring">
+<div class="container">
+<h2>Fyring og oppvarming</h2>
+
+<div class="card">
+
+<h3>Vedovn</h3>
+
+<ol>
+<li>Åpne trekken fullt.</li>
+<li>Bruk opptenningsved og opptenningsbriketter.</li>
+<li>Legg små vedkubber øverst.</li>
+<li>Tenn opp.</li>
+<li>Legg på større ved når det brenner godt.</li>
+</ol>
+
+<br>
+
+<div class="highlight">
+Bruk kun tørr ved. Ikke brenn søppel, plast eller papp.
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="badstu">
+<div class="container">
+<h2>Badstu</h2>
+
+<div class="card">
+
+<h3>Bruk av badstuen</h3>
+
+<ul>
+<li>Kontroller at ingenting ligger på ovnen.</li>
+<li>Forvarm badstuen i ca. 30–60 minutter.</li>
+<li>Hold døren lukket under oppvarming.</li>
+<li>Slå av ovnen etter bruk.</li>
+<li>La døren stå på gløtt for utlufting.</li>
+</ul>
+
+<div class="highlight">
+Badstuovnen skal aldri brukes til tørking av klær.
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="renovasjon">
+<div class="container">
+<h2>Renovasjon</h2>
+
+<div class="card">
+
+<ul>
+<li>Sorter avfall etter lokale retningslinjer.</li>
+<li>Tøm alle innvendige søppelbøtter før avreise.</li>
+<li>Glass og metall sorteres separat.</li>
+<li>Papp og papir sorteres separat.</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+<section id="vann">
+<div class="container">
+<h2>Vann og avløp</h2>
+
+<div class="card">
+
+<ul>
+<li>Ikke skyll ned våtservietter.</li>
+<li>Ikke kast papirhåndklær eller hygieneartikler i toalettet.</li>
+<li>Kontakt hytteeier ved problemer.</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+<section id="elbil">
+<div class="container">
+<h2>Elbillading</h2>
+
+<div class="card">
+
+<ul>
+<li>Bruk kun godkjent ladeutstyr.</li>
+<li>Ikke bruk vanlig stikkontakt til langvarig lading.</li>
+<li>Koble fra og rydd kabel etter bruk.</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+<section id="utsjekk">
+<div class="container">
+<h2>Utsjekk</h2>
+
+<div class="card">
+
+<ul class="checklist">
+<li>✅ Vask opp og rydd kjøkkenet</li>
+<li>✅ Tøm kjøleskapet</li>
+<li>✅ Ta ut søppel</li>
+<li>✅ Slå av lys</li>
+<li>✅ Lukk vinduer</li>
+<li>✅ Lås dørene</li>
+<li>✅ Slå av badstuen</li>
+<li>✅ Senk varmen etter avtale</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+<section id="kontakt">
+<div class="container">
+<h2>Kontaktinformasjon</h2>
+
+<div class="card">
+
+<p><strong>Hytteeier:</strong> Pål Norderhaug</p>
+
+<p>
+Telefon: +47 XX XX XX XX<br>
+E-post: din.epost@domene.no
+</p>
+
+</div>
+</div>
+</section>
+
+<footer>
+<p>© Rømåsen 341 | Velkommen til fjells</p>
+</footer>
+
+</body>
+</html>
